@@ -22,7 +22,7 @@ def get_personal_data():
                 </p>
 
                 <p>
-                    When I'm not thinking about lanugage, I like to play the electric bass, go out into nature, and read books. My favorite national parks are Death Valley and Joshua Tree, and my favorite book is Frankenstein by Mary Shelley. I'm also a big fan of Emoji 🌃
+                    When I'm not thinking about language, I like to play the electric bass, go out into nature, and read books. My favorite national parks are Death Valley and Joshua Tree, and my favorite book is Frankenstein by Mary Shelley. I'm also a big fan of Emoji 🌃
                 </p>
 
                 <p>
@@ -64,19 +64,11 @@ def get_personal_data():
                                 <a href="https://www.unicode.org/emoji/charts/emoji-released.html">Recently Added Emoji</a>
                             </li>
                             <li>
-                                The fonts for this website are <a href="https://fonts.google.com/specimen/Doppio+One?preview.script=Latn">Doppio One</a> for the header, <a href="https://fonts.google.com/specimen/Sora?preview.script=Latn">Sora</a> for the body text, and <a href="https://en.wikipedia.org/wiki/Computer_Modern">Computer Modern Serif</a>
+                                The fonts for this website are <a href="https://fonts.google.com/specimen/Doppio+One?preview.script=Latn">Doppio One</a> for the header, <a href="https://fonts.google.com/specimen/Sora?preview.script=Latn">Sora</a> for the body text, and <a href="https://en.wikipedia.org/wiki/Computer_Modern">Computer Modern Serif</a> for the figure caption.
                             </li>
                         </ol>
 
                     </div>
-
-                    <!--
-                    <a href="https://m-Brubaker.github.io/assets/other/bio.txt" target="_blank" style="margin-right: 5px"><i class="fa-solid fa-graduation-cap"></i> Bio</a>
-                    <a href="mailto:micBrubaker1@gmail.com" style="margin-right: 5px"><i class="far fa-envelope-open fa-lg"></i> Mail</a>
-                    <a href="https://twitter.com/Mi_Brubaker" target="_blank" style="margin-right: 5px"><i class="fab fa-twitter fa-lg"></i> Twitter</a>
-                    <a href="https://scholar.google.com/citations?user=v1O7i_0AAAAJ&hl=en" target="_blank" style="margin-right: 5px"><i class="fa-solid fa-book"></i> Scholar</a>
-                    <a href="https://www.linkedin.com/in/Daniel-Brubaker" target="_blank" style="margin-right: 5px"><i class="fab fa-linkedin fa-lg"></i> LinkedIn</a>
-                    -->
                 </p>
     """
     footer = """
@@ -91,7 +83,7 @@ def get_personal_data():
                         Based on a template by <a href="https://github.com/m-niemeyer/m-niemeyer.github.io">Michael Niemeyer</a>.
                     </p>
                     <p style="margin-top:-15px"> 
-                        Picture of Josua Tree National Park by <a href="http://www.photography.mattfield.com/">Matthew Field</a>, edited by me, and used under the <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA 3.0 License</a>
+                        Picture of Joshua Tree National Park by <a href="http://www.photography.mattfield.com/">Matthew Field</a>, edited by me, and used under the <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA 3.0 License</a>
                     </p>
                     
                 </div>
