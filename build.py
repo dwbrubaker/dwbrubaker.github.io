@@ -29,19 +29,45 @@ def get_personal_data():
                     <a href="mailto:dwb60@georgetown.edu" style="margin-right: 5px;"> {emoji_icon("1F4E7", "1.3em")} <span style="vertical-align: middle;"><b>Mail</b></span></a>
                     <a href="assets/pdf/Daniel_Brubaker_CV.pdf" target="_blank" style="margin-right: 5px">{emoji_icon("1F4C4", "1.3em")} <span style="vertical-align: middle;"><b>CV</b></span></a>
                     <a href="https://github.com/whilsun" target="_blank" style="margin-right: 5px"><i class="fab fa-github fa-lg" style="vertical-align: middle;"></i> <span style="vertical-align: middle;"><b>Github</b></span></a>
-                    <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#trivia" data-toggle="collapse" style="margin-left: -15px; margin-top: -2px;">{emoji_icon("1F996","1.3em")}<b>Trivia</b></button>
+                    <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#trivia" data-toggle="collapse" style="margin-left: -15px; margin-top: -2px;">{emoji_icon("1F996","1.3em")}<b>Random Trivia</b></button>
                     <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#links" data-toggle="collapse" style="margin-left: -25px; margin-top: -2px;">{emoji_icon("1F517","1.3em")}<b>Links</b></button>
                     
                     
-                    <div id="trivia" class="collapse" style="background: #cee0fd">
+                    <div id="trivia" class="collapse" style="background: #cee0fd; padding: 1em">
                     <span style="font-weight: bold;"></span>
-                    Under Construction!🏗️
-                    <!--The infinity emoji ♾️'s official name is U+267E PERMANENT PAPER SIGN, denoting acid-free paper. Without the variation selector that presents it as an emoji, it looks like this: ♾ -->
+                    <p>
+                    The infinity emoji ♾️'s official name is <span class="mono">U+267E PERMANENT PAPER SIGN</span>, denoting <a href="https://en.wikipedia.org/wiki/Acid-free_paper">acid-free paper</a>.
+                    </p>
+                    <p>
+                    There are two Unicode characters whose permanent, official names have <a href="https://www.unicode.org/L2/L2005/05137-defectivenames.pdf">typos</a>:
+                    <ol>
+                        <li>
+                            <span class="mono">U+FE18 ︘ PRESENTATION FORM FOR VERTICAL RIGHT WHITE LENTICULAR BRA<span style="text-decoration: underline;">KC</span>ET</span>
+                        </li>
+                        <li>
+                            <span class="mono">U+1D0C5 𝃅 BYZANTINE MUSICAL SYMBOL F<span style="text-decoration: underline;">HT</span>ORA SKLIRON CHROMA VASIS</span>
+                        </li>
+                    </ol>
+                    </p>
+                    
                     </div>
 
-                    <div id="links" class="collapse" style="background: #ead4f7">
-                    <span style="font-weight: bold;"></span>
-                    Under Construction!🏗️
+                    <div id="links" class="collapse" style="background: #ead4f7; padding: 1em">
+                        <p>
+                        Here are some links to websites I find useful, fun, or otherwise interesting:
+                        </p>
+                        <ol>
+                            <li>
+                                <a href="https://r12a.github.io/uniview/index.html">r12a's Unicode Character Viewer</a>
+                            </li>
+                            <li> 
+                                <a href="https://www.unicode.org/emoji/charts/emoji-released.html">Recently Added Emoji</a>
+                            </li>
+                            <li>
+                                The fonts for this website are <a href="https://fonts.google.com/specimen/Doppio+One?preview.script=Latn">Doppio One</a> for the header, <a href="https://fonts.google.com/specimen/Sora?preview.script=Latn">Sora</a> for the body text, and <a href="https://en.wikipedia.org/wiki/Computer_Modern">Computer Modern Serif</a>
+                            </li>
+                        </ol>
+
                     </div>
 
                     <!--
@@ -238,6 +264,10 @@ def get_index_html():
             -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 10px), transparent 100%);
             mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 10px), transparent 100%);
         }}
+    }}
+
+    .mono {{
+        font-family: 'Lucida Console', monospace
     }}
 
     </style>
