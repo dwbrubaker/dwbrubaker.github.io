@@ -121,7 +121,7 @@ def get_paper_entry(entry_key, entry):
         s += f"""<a href="{entry.fields[link]}" target="_blank">{entry.fields['title']}</a> <br>"""
 
     s += f"""{generate_person_html(entry.persons['author'])} <br>"""
-    s += f"""<span style="font-style: italic;">{entry.fields['booktitle']}</span>, {entry.fields['year']} <br>"""
+    s += f"""<span style="font-style: italic;">{entry.fields['booktitle'].replace("{",'<b>').replace("}","</b>")}</span>, {entry.fields['year']} <br>"""
 
     # artefacts = {'url': 'Paper', 'pdf': 'Paper', 'supp': 'Supplemental', 'video': 'Video', 'poster': 'Poster', 'code': 'Code'}
     # i = 0
