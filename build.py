@@ -210,19 +210,6 @@ def get_index_html():
   
   <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/bitmaks/cm-web-fonts@latest/fonts.css">
 
-  <script>
-    if (
-        /iPhone|iPad|iPod/.test(navigator.userAgent) &&
-        /Safari/.test(navigator.userAgent) &&
-        !/CriOS|FxiOS|EdgiOS|OPiOS/.test(navigator.userAgent)
-    ) {{
-        document.querySelectorAll('.image-border img').forEach(img => {{
-        img.style.webkitMaskImage =
-            'linear-gradient(to bottom, #000 0%, #000 calc(100% - 10px), transparent 100%)';
-        }});
-    }}
-  </script>
-
   <style>
   
     h1 {{
@@ -239,20 +226,60 @@ def get_index_html():
         color: #222;
         }}
 
-    .img-reveal {{
+    .sticky-wrap {{
+        --ratio: 3.5306242638;   
+        --hidden: 0.65;          
+
         position: sticky;
-        bottom: 0;
-
-        height: 10vh;
-        overflow: hidden;
-
-        
+        bottom: 0;               
         z-index: 10;
+
+        aspect-ratio: calc(var(--ratio) / (1 - var(--hidden)));
+        margin-bottom: calc(100% * var(--hidden) / var(--ratio));
     }}
 
+    .sticky-wrap img {{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        display: block;
+    }}
+
+    #fixed-bottom {{
+        position: fixed;
+        bottom: -8px;
+        left: 0;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 12px;
+        z-index: 50;
+        background-color: #FFFFFF;
+        /* Hide by default */
+        display: none;
+    }}
+
+    #iphone-spacer {{
+        display:none;
+    }}
+ 
+    @supports (-webkit-text-size-adjust: none) and (font: -apple-system-body) and (-webkit-touch-callout: none) {{
+    @media (width < 768px) {{
+        #fixed-bottom {{
+            /* Show on Safari 26+ AND small viewport width devices */
+                display: block;
+            }}
+        }}
+        #iphone-spacer {{
+                min-height:2px;
+                display: block;
+            }}
+    }}
     
     @media (max-width: 767px) {{
-            .image-fade  {{
+        .image-fade  {{
             -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 10px), transparent 100%);
             mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 10px), transparent 100%);
         }}
@@ -261,6 +288,7 @@ def get_index_html():
     .mono {{
         font-family: 'Lucida Console', monospace
     }}
+
 
     </style>
 </head>
@@ -315,7 +343,16 @@ def get_index_html():
         </div>
     </div>
 
-    <img src="assets/img/jtree_bg.png" style="height:100%; bottom:-20vw" class="image-fade img-reveal img-fluid w-100" alt="Panoramic view of Joshua Tree National Park.">
+    <!--
+    <img src="assets/img/jtree_bg.png" style="height:100%; bottom:-20dvw"  class="image-fade img-reveal img-fluid w-100" alt="Panoramic view of Joshua Tree National Park.">
+    -->
+
+
+    <div class="sticky-wrap">
+        <img src="assets/img/jtree_bg.png" class="image-fade" alt="Panoramic view of Joshua Tree National Park.">
+    </div>
+    <div id="fixed-bottom"> </div>
+    <div id="iphone-spacer"></div>
 
     <!-- Optional JavaScript -->
     <!-- jQuery first, then Popper.js, then Bootstrap JS -->
