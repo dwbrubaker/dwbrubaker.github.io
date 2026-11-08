@@ -343,10 +343,6 @@ def get_index_html():
         </div>
     </div>
 
-    <!--
-    <img src="assets/img/jtree_bg.png" style="height:100%; bottom:-20dvw"  class="image-fade img-reveal img-fluid w-100" alt="Panoramic view of Joshua Tree National Park.">
-    -->
-
 
     <div class="sticky-wrap">
         <img src="assets/img/jtree_bg.png" class="image-fade" alt="Panoramic view of Joshua Tree National Park.">
