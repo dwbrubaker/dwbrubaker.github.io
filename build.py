@@ -36,6 +36,10 @@ def get_personal_data():
                     <div id="trivia" class="collapse" style="background: #cee0fd; padding: 1em">
                     <span style="font-weight: bold;"></span>
                     <p>
+                    My favorite Wikipedia page is <a href="https://en.wikipedia.org/wiki/With_100_Kazoos">With 100 Kazoos</a>.
+
+                    </p>
+                    <p>
                     The infinity emoji ♾️'s official name is <span class="mono">U+267E PERMANENT PAPER SIGN</span>, denoting <a href="https://en.wikipedia.org/wiki/Acid-free_paper">acid-free paper</a>.
                     </p>
                     <p>
