@@ -73,7 +73,6 @@ def get_personal_data():
     """
     footer = """
             <div class="col-sm-12">
-                <h3></h3>
                 <p style="margin-top:-15px"> 
                 All content is human-generated. 
                 </p>
@@ -323,14 +322,14 @@ def get_index_html():
                 </div>
                 <div class="row" style="margin-top: 1em;">
                     <div class="col-sm-12" >
-                        <h4>Publications &#x1F4DC;</h4>
+                        <h2>Publications &#x1F4DC;</h2>
                         {pub}
                     </div>
                 </div>
                 <!--
                 <div class="row" style="margin-top: 3em;">
                     <div class="col-sm-12" >
-                        <h4>Talks</h4>
+                        <h2>Talks</h2>
                         {talks}
                     </div>
                 </div>
